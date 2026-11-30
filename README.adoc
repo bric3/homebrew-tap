@@ -31,6 +31,15 @@ brew install bric3/tap/glow-adoc
 Read AsciiDoc in the terminal. Installs the release ZIP and Java 27.
 
 
+* https://github.com/bric3/TokenEconomizer-native[TokenEconomizer native]
++
+[source,bash]
+----
+brew install bric3/tap/tokeneconomizer
+----
++
+Builds the latest `main` branch with Rust. Run `brew info bric3/tap/tokeneconomizer` for Codex and Claude Code registration commands.
+
 * https://github.com/daveallie/grapple[grapple]
 +
 [source,bash]
