@@ -1,6 +1,6 @@
 cask "grinch" do
-  version "1.0.0"
-  sha256 "5e6dd160e804ebe1b92d65377f5715138830f685dc8b0f24cdf2757aee7fcef7"
+  version "1.0.1"
+  sha256 "777479a6e429e991f55ec934f6efbc8111e143a01da12a9c342a0662a9e27608"
 
   url "https://github.com/jamtur01/grinch/releases/download/v#{version}/Grinch-v#{version}.dmg"
   name "Grinch"
